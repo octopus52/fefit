@@ -225,7 +225,7 @@ setInterval(()=>{
 },230);
 
 /* ---------- состояние ---------- */
-/* ---------- состояние ---------- */
+
 let st='load',S=1,dpr=1,W=480,HL=WH,oy=0,t=0,last=0;
 let score=0,dist=0,speed=300,th=0,thT=0,lth=-1,py=GY,vy=0,ground=true,jbuf=0,gapLeft=0,shake=0,overT=0;
 let obs=[],ps=[];
@@ -274,7 +274,7 @@ function submitScore() {
     return;
   }
   if (!currentSessionId) {
-    statusEl.textContent = 'Ошибка: вы зашли в игру до обновления сайта? Обновите страницу';
+    statusEl.textContent = 'Счёт не сохранён (включите VPN!)';
     return;
   }
 
